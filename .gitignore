@@ -1,0 +1,6 @@
+# RSA key pair
+private_key.pem
+public_key.pem
+
+# SQLite database
+bootstrap.db
